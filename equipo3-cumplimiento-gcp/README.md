@@ -55,7 +55,7 @@ services/freno/     alertas de presupuesto
 sensors/drift/      drift por evento y verificación horaria
 tests/              los tres flujos de punta a punta y la consistencia del catálogo
 scripts/            configuración de GitHub
-docs/               ADR, contrato de eventos y runbooks
+docs/               ADR, contrato de eventos, runbooks, manuales y guía de instalación
 ../.github/         workflows, plantillas y CODEOWNERS (GitHub solo los lee en la raíz)
 ```
 
@@ -100,5 +100,7 @@ cd ../../.. && python3 gate/evaluar_plan.py && cat veredicto.md
 | Claudio Patricio Cantú Alanis | Ingeniero IaC |
 | Diego José Roca Rodríguez | Ingeniero de Seguridad |
 | Paulo de Jesús Ibarra Carballo | Scrum Master e Ingeniero del agente |
+
+Manuales de la versión v1.0-RC1: [usuario](docs/manual-usuario.md), [técnico](docs/manual-tecnico.md) y [guía de instalación](docs/guia-instalacion.md). Notas de la versión: [docs/notas-v1.0-RC1.md](docs/notas-v1.0-RC1.md).
 
 Cómo trabajamos (ramas, commits, PR y Definition of Done): [CONTRIBUTING.md](CONTRIBUTING.md). Decisiones de arquitectura: [ADR-0001](docs/adr/0001-arquitectura.md) y [ADR-0002](docs/adr/0002-conexion-de-los-servicios.md). El PDF [docs/pendiente-fuera-del-codigo.pdf](docs/pendiente-fuera-del-codigo.pdf) es la foto del 28 de octubre; lo vigente es el runbook.
